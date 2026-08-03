@@ -1,0 +1,30 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    /* background: linear-gradient(135deg, #0f172a, #020617); */
+    background-image: linear-gradient(to right, #434343 0%, black 100%);
+  color: white;
+}
+
+.navbar {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.nav-link {
+  color: #999 !important;
+}
+
+.nav-link:hover {
+  color: #fff !important;
+}
+
+

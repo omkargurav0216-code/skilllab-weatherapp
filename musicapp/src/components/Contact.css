@@ -1,0 +1,78 @@
+
+.contact-container {
+  min-height: 100vh;
+  padding: 60px;
+  background: linear-gradient(to right, #000000, #152331);
+  color: #eaeaea;
+  font-family: "Inter", sans-serif;
+}
+
+.custom-list {
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+}
+
+.custom-list .list-group-item {
+  background: transparent;
+  color: #a0a0a0;
+  border: none;
+  padding: 16px 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.custom-list .list-group-item:hover {
+  background: rgba(255, 255, 255, 0.05);
+  color: #ffffff;
+}
+
+
+.custom-list .active {
+  background: rgba(255, 255, 255, 0.08) !important;
+  color: #ffffff !important;
+  font-weight: 600;
+  border-left: 3px solid #4a90e2;
+}
+
+.content-card {
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 16px;
+  padding: 30px;
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: 0.3s;
+}
+
+.content-card:hover {
+  box-shadow: 0 0 30px rgba(21, 35, 49, 0.6);
+}
+
+.content-card section {
+  margin-bottom: 40px;
+}
+
+.content-card h4 {
+  color: #ffffff;
+  margin-bottom: 10px;
+  font-size: 24px;
+}
+
+.content-card p,
+.content-card li {
+  color: #cfcfcf;
+  line-height: 1.6;
+}
+
+
+.content-card section:not(:last-child) {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  padding-bottom: 20px;
+}
+
+@media (max-width: 768px) {
+  .contact-container {
+    padding: 30px;
+  }
+}

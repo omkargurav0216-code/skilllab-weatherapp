@@ -1,0 +1,67 @@
+
+.home-container {
+  display: grid;
+  min-height: calc(100vh - 60px);
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  
+  gap: 25px;
+  padding: 40px;
+}
+
+.home-card {
+  width: 300px;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.447);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  border: 1px solid rgba(255,255,255,0.1);
+
+  
+  height: fit-content;
+  overflow: hidden;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.home-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+.home-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+
+}
+
+.card-body {
+  padding: 15px;
+}
+
+.song-card-title {
+  font-size: 18px;
+  margin-bottom: 8px;
+  color: #ffffff;
+}
+
+.card-text {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 8px 14px;
+  background: linear-gradient(to right, #000000, #152331);
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.btn:hover {
+  background-color: #1ed760;
+}

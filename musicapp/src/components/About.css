@@ -1,0 +1,116 @@
+/* Background + layout */
+.about-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 60px;
+  padding: 60px;
+  min-height: 100vh;
+    background: linear-gradient(to right, #000000, #152331);
+  color: #eaeaea;
+  font-family: "Inter", sans-serif;
+}
+
+/* LEFT SIDE */
+.about-left h1 {
+  font-size: 52px;
+  margin-bottom: 20px;
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, #1db954, #1ed760, #66ffcc);
+}
+
+.about-left p {
+  font-size: 18px;
+  line-height: 1.7;
+  margin-bottom: 18px;
+  color: #b3b3b3;
+}
+
+.highlight {
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.about-left h2 {
+  margin-top: 40px;
+  font-size: 28px;
+}
+
+.about-left a {
+  color: gray;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.about-left a:hover {
+  text-decoration: underline;
+}
+
+/* RIGHT SIDE CARDS */
+.about-right {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 16px;
+  padding: 25px;
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border: 1px solid rgba(29, 185, 84, 0.4);
+  box-shadow: 0 0 25px rgba(29, 185, 84, 0.15);
+}
+
+.card h2 {
+  font-size: 24px;
+  margin-bottom: 12px;
+}
+
+.card p {
+  margin: 5px 0;
+  color: #cfcfcf;
+}
+
+/* Offices */
+.office-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-top: 10px;
+}
+
+.office {
+  background: rgba(255, 255, 255, 0.02);
+  padding: 15px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.office:hover {
+  background: rgba(29, 185, 84, 0.08);
+}
+
+.office h3 {
+  color: #1db954;
+  margin-bottom: 5px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .about-container {
+    grid-template-columns: 1fr;
+    padding: 30px;
+  }
+
+  .office-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,8 @@
+.title {
+  font-size: 32px;
+  margin-bottom: 30px;
+  color: #333;
+  text-align: center;
+  text-shadow: 2px 2px 4px #c5ccd3,
+               -2px -2px 4px #ffffff;
+}

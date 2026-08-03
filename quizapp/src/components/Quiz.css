@@ -1,0 +1,142 @@
+body {
+  background-color: #e6edf3;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.App {
+  text-align: center;
+}
+
+.div {
+  background: #e6edf3;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow:
+    8px 8px 16px #c5ccd3,
+    -8px -8px 16px #ffffff;
+  width: 350px;
+  animation: fadeIn 0.4s ease-in;
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+li {
+  padding: 12px 15px;
+  margin: 10px 0;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  background: #e6edf3;
+  box-shadow:
+    4px 4px 8px #c5ccd3,
+    -4px -4px 8px #ffffff;
+}
+
+li:hover {
+  box-shadow:
+    inset 4px 4px 8px #c5ccd3,
+    inset -4px -4px 8px #ffffff;
+}
+
+li:active {
+  transform: scale(0.98);
+}
+
+.selected {
+  background-color: #b3e5fc;
+  color: #333;
+  font-weight: 600;
+}
+
+.button {
+  margin-top: 20px;
+  padding: 12px;
+  width: 100%;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 16px;
+  background: #000;
+  color: white;
+  box-shadow:
+    6px 6px 12px #c5ccd3,
+    -6px -6px 12px #ffffff;
+  transition: all 0.2s ease;
+}
+.button-disable {
+  margin-top: 20px;
+  padding: 12px;
+  width: 100%;
+  border: none;
+  border-radius: 12px;
+  background: #d1d9e0;
+  color: #999;
+  cursor: not-allowed;
+  box-shadow: none;
+  box-shadow:
+    6px 6px 12px #c5ccd3,
+    -6px -6px 12px #ffffff;
+  transition: all 0.2s ease;
+}
+
+.result {
+  text-align: center;
+  animation: fadeIn 0.5s ease-in;
+}
+
+.result h2 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.score {
+  font-size: 22px;
+  font-weight: bold;
+  margin: 15px 0;
+  color: #000;
+  padding: 10px;
+  border-radius: 12px;
+  background: #e6edf3;
+  box-shadow:
+    inset 4px 4px 8px #c5ccd3,
+    inset -4px -4px 8px #ffffff;
+}
+
+.progress-container {
+  width: 100%;
+  height: 12px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  background: #e6edf3;
+  box-shadow:
+    inset 4px 4px 8px #c5ccd3,
+    inset -4px -4px 8px #ffffff;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #111, #000);
+  transition: width 0.3s ease-in-out;
+}
+
+.progress-text {
+  font-size: 14px;
+  margin-bottom: 10px;
+  color: #555;
+}
