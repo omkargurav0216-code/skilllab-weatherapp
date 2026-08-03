@@ -6,6 +6,8 @@ function Weather() {
   const [weather, setWeather] = useState(null);
   const [loading, setLoading] = useState(false);
 
+  const API_KEY = import.meta.env.VITE_OPENWEATHERMAP_API_KEY;
+
   const handleChange = (e) => setCity(e.target.value);
 
   const fetchWeather = async () => {
@@ -13,7 +15,7 @@ function Weather() {
       setLoading(true);
 
       const response = await axios.get(
-        `https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=611297af5643b052eff9448fa0d06fc2`,
+        `https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=${API_KEY}`,
       );
       console.log(response);
 
